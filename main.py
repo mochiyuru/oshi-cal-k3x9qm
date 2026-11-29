@@ -10,7 +10,7 @@ import sys
 
 import yaml
 
-from fetchers import FETCHERS
+from sources import FETCHERS
 from models import group_label
 from ics_writer import write_ics
 from notifier import format_line, send

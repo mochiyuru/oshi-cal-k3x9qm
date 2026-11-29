@@ -3,7 +3,7 @@
 playwright を使うには:  pip install playwright && python -m playwright install chromium
 """
 import yaml
-from fetchers import FETCHERS
+from sources import FETCHERS
 
 cfg = yaml.safe_load(open("config.yaml", encoding="utf-8"))
 for gkey, g in cfg["groups"].items():
