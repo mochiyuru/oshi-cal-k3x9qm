@@ -1,0 +1,44 @@
+# 通知を初回実行時にも送るか（false: 初回は既存分を登録するだけ）
+notify_on_first_run: false
+
+# 何日前までのイベントをカレンダーに残すか
+ics_keep_past_days: 30
+
+groups:
+  equal_love:
+    name: "=LOVE"
+    sources: []      # TODO: ステップBで調査して追加
+  nogizaka46:
+    name: "乃木坂46"
+    sources: []
+  ocha_norma:
+    name: "OCHA NORMA"
+    sources: []
+  juice_juice:
+    name: "Juice=Juice"
+    sources:
+      # ハロプロ公式のスケジュールJSON。3グループ分を1ソースでまとめて取得する
+      - type: helloproject_json
+        kind: event
+        page_url: "https://helloproject.com/schedule/"
+        json_url: "https://helloproject.com/json/2611232200-DPryR7MQYTPHZ6fC/2026_schedules.json"  # 探索失敗時の保険
+        artists: {juice_juice: 36, angerme: 29, ocha_norma: 634}
+        skip_recurring: true          # 「毎週○曜日」の定期番組を除外
+        # categories: [CONCERT, EVENT, STAGE, STREAM, RELEASE, TICKET, TV, RADIO]   # 既定。WEB / MAGAZINE / BIRTHDAY を足すことも可
+      # ハロプロ公式のニュース一覧
+      - type: helloproject_news
+        kind: news
+        page_url: "https://helloproject.com/news/"
+        json_url: "https://helloproject.com/json/2611232210-sHI3nDcsgpeWuX76/2026_news_list.json"  # 探索失敗時の保険
+        artists: {juice_juice: 36, angerme: 29, ocha_norma: 634}
+        # グッズ・特典・電子書籍などの定型告知が多いので、不要なら除外
+        # exclude_regex: "UF Goods Land|UFW Web Store|大阪店来店写真|オデッセー出版|ご購入特典|ショップキャンペーン"
+  angerme:
+    name: "アンジュルム"
+    sources: []
+
+# sources の書き方（例）
+#   - {type: rss,  kind: news,  url: "https://example.com/feed.xml"}
+#   - {type: ics,  kind: event, url: "https://example.com/juice.ics",
+#      exclude_regex: "ラジオ|YouTube"}        # タイトルで絞り込み(任意)
+#   - {type: html_xxx, kind: event, url: "https://example.com/schedule"}   # 自作Fetcherを fetchers/__init__.py に登録
