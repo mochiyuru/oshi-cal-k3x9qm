@@ -1096,4 +1096,17 @@ LOCATION:幕張メッセ 国際展示場 ホール6 （千葉）
 URL:https://helloproject.com/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4
  508b9b0831c9b1b0d3042e70/
 END:VEVENT
+BEGIN:VEVENT
+UID:a57cd83f06785ef09e1c0119158969ab8ca6da27@idol-notify
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:[Juice=Juice] CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated b
+ y THE FIRST TAKE
+LOCATION:Kアリーナ横浜 / ぴあアリーナMM / KT Zepp Yokohama / 
+ 横浜赤レンガ倉庫 赤レンガパーク特設会場＆イベント
+ 広場 / 臨港パーク （神奈川）
+URL:https://helloproject.com/event/ddbabef9841132c9030f2400b8ab4719148c472b
+ 4524e2d4775de11958d01dc5/
+END:VEVENT
 END:VCALENDAR
