@@ -484,6 +484,15 @@ URL:https://helloproject.com/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547
  fa847dd6ca184e66e0fc0c08/
 END:VEVENT
 BEGIN:VEVENT
+UID:3852ccef29bff39e2a09c3e80088ee1ca85b4a6d@idol-notify
+DTSTAMP:20260101T000000Z
+DTSTART:20270103T144500Z
+DTEND:20270103T161500Z
+SUMMARY:[Juice=Juice] [TV] テレビ東京「大正製薬presents プレミ
+ アMelodiX! スペシャル2027」
+URL:https://www.tv-tokyo.co.jp/melodix_premium/sp2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:e36fac60ae850f9e9b3b9651f67b6bbeb93a9e75@idol-notify
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T040000Z
